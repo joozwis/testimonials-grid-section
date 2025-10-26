@@ -1,0 +1,37 @@
+@use "variables" as v;
+
+@mixin text-preset-1 {
+  font-size: v.$font-size-lg;
+  font-weight: v.$fw-semibold;
+  line-height: 120%;
+}
+
+@mixin text-preset-2 {
+  font-size: 1.3rem;
+  font-weight: v.$fw-medium;
+  line-height: 110%;
+}
+
+@mixin text-preset-3 {
+  font-size: 1.3rem;
+  font-weight: v.$fw-medium;
+  line-height: 140%;
+}
+
+@mixin text-preset-4 {
+  font-size: 1.1rem;
+  font-weight: v.$fw-medium;
+  line-height: 110%;
+}
+
+@mixin tablet {
+  @media (min-width: v.$bp-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: v.$bp-desktop) {
+    @content;
+  }
+}

@@ -1,0 +1,202 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  line-height: 1.5;
+  font-size: 1.6rem;
+  letter-spacing: 0;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  font-family: "Barlow", sans-serif;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  margin-top: 11.2rem;
+  background-color: #f5f6f5;
+}
+
+.wrapper {
+  margin: 0 auto;
+  width: min(90%, 114rem);
+}
+
+.testimonial-container {
+  display: grid;
+  gap: 3.2rem;
+  justify-items: center;
+}
+.testimonial-container li {
+  list-style: none;
+  width: min(90%, 55rem);
+}
+.testimonial-container .testimonial {
+  display: grid;
+  padding: 3.2rem;
+  gap: 1.6rem;
+  border-radius: 0.8rem;
+  box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.2474);
+  background-color: #ffffff;
+  height: 100%;
+}
+.testimonial-container .testimonial--dark-blue {
+  background-color: #19202d;
+  color: #ffffff;
+}
+.testimonial-container .testimonial--grey {
+  background-color: #48556a;
+  color: #ffffff;
+}
+.testimonial-container .testimonial--purple {
+  background-color: #733fc8;
+  color: #ffffff;
+}
+.testimonial-container .testimonial__avatar-container {
+  width: 56px;
+  height: 56px;
+}
+.testimonial-container .testimonial__author {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.testimonial-container .testimonial__header {
+  display: flex;
+  gap: 1.6rem;
+}
+.testimonial-container .testimonial__name {
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 110%;
+}
+.testimonial-container .testimonial__position {
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 110%;
+  color: #676d7e;
+}
+.testimonial-container .testimonial__position--grey {
+  color: #a3aab4;
+}
+.testimonial-container .testimonial__position--purple {
+  color: #ede4ff;
+}
+.testimonial-container .testimonial__title {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 120%;
+}
+.testimonial-container .testimonial__title--dark-blue {
+  color: #cfcfcf;
+}
+.testimonial-container .testimonial__title--grey {
+  color: #48556a;
+}
+.testimonial-container .testimonial__user-avatar {
+  border-radius: 999px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.testimonial-container .testimonial__user-avatar--purple-border {
+  outline: #a775f1 2px solid;
+}
+.testimonial-container .testimonial__quote {
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 140%;
+  color: #676d7e;
+}
+.testimonial-container .testimonial__quote--dark-blue {
+  color: #e7eaee;
+}
+.testimonial-container .testimonial__quote--grey {
+  color: #e7eaee;
+}
+.testimonial-container .testimonial__quote--purple {
+  color: #ede4ff;
+}
+
+@media (min-width: 48rem) {
+  .testimonial-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonial-container li {
+    width: 100%;
+  }
+  .testimonial-container > :first-child {
+    grid-column: 1/-1;
+  }
+  .testimonial-container > :nth-of-type(4) {
+    grid-column: 1/-1;
+  }
+  .testimonial-container > :nth-of-type(5) {
+    grid-column: 1/-1;
+  }
+}
+@media (min-width: 90rem) {
+  .testimonial-container {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  }
+  .testimonial-container > :first-child {
+    grid-column: 1/3;
+    grid-row: 1/2;
+  }
+  .testimonial-container > :nth-of-type(2) {
+    grid-column: 3/4;
+    grid-row: 1/2;
+  }
+  .testimonial-container > :nth-of-type(3) {
+    grid-column: 1/2;
+    grid-row: 2/3;
+  }
+  .testimonial-container > :nth-of-type(4) {
+    grid-column: 2/4;
+    grid-row: 2/3;
+  }
+  .testimonial-container > :nth-of-type(5) {
+    grid-column: 4/5;
+    grid-row: 1/-1;
+  }
+}/*# sourceMappingURL=style.css.map */
